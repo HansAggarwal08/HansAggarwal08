@@ -25,5 +25,5 @@
 - Building daily problem-solving habits
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn Profile URL]
-- Email: [Your College Email Address]
+- LinkedIn: [www.linkedin.com/in/hans-aggarwal-78a609432]
+- Email: [hansaggarwal17@gmail.com]
