@@ -26,4 +26,3 @@
 
 ## Connect With Me
 - LinkedIn: [www.linkedin.com/in/hans-aggarwal-78a609432]
-- Email: [NA]
